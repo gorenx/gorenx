@@ -2,7 +2,7 @@
   <strong>English</strong> · <a href="https://github.com/gorenx/gorenx/blob/main/README.zh-CN.md">简体中文</a>
 </div>
 
-I build local-first AI systems and desktop software in Go and TypeScript. Most of my work focuses on deterministic local state, durable memory, and end-to-end macOS apps.
+I build composable AI systems and desktop software in Go and TypeScript. My work centers on explicit state ownership, pluggable storage, model, and tool adapters, and services that run standalone or deploy as backends.
 
 ## Vein
 
@@ -15,11 +15,11 @@ I build local-first AI systems and desktop software in Go and TypeScript. Most o
     </td>
     <td valign="top">
       <strong><a href="https://vein.angoren.com/">vein.</a></strong> · Write from life. Leave a mark.<br /><br />
-      Local-first AI creation workstation for Apple silicon Macs, built with Electron, React, Go, and SQLite.
+      AI creation workstation for Apple silicon Macs, built with Electron, React, Go, and SQLite.
       <ul>
-        <li><strong>Go-owned local engine:</strong> SQLite (FTS5/BM25) storage, transactions, revision-conflict guards, and immutable version history managed in Go; model sessions never act as business truth.</li>
-        <li><strong>Notes, files, and coding sessions:</strong> Capture text, PDF, DOCX, images, and video, or run a resumable distillation pipeline over local <strong>Claude Code / Codex</strong> sessions into evidence-linked materials.</li>
-        <li><strong>Structured co-editing and delivery:</strong> Bidirectional canvas-to-manuscript links, selectable sentence diffs, installable Skills and image generation, multi-platform branches (WeChat Official Account, Zhihu, X), and direct draft-box delivery via a built-in browser.</li>
+        <li><strong>Go domain service:</strong> Go owns business rules, transactions, revision-conflict guards, and immutable version history behind replaceable adapters; agent runtimes and model sessions never act as business truth. Data defaults to on-device SQLite (FTS5/BM25) and works without an account.</li>
+        <li><strong>Multi-source materials and session distillation:</strong> Notes, PDF, DOCX, images, and video, plus a resumable distillation pipeline that turns <strong>Claude Code / Codex</strong> sessions into evidence-linked materials with checkpoints and recovery.</li>
+        <li><strong>Multi-engine co-editing and delivery:</strong> Model APIs and local coding agents, installable Skills, image generation, bidirectional canvas-to-manuscript links, sentence-level diffs, multi-platform branches (WeChat Official Account, Zhihu, X), and draft-box delivery via a built-in browser.</li>
       </ul>
       <a href="https://vein.angoren.com/">Website</a> ·
       <a href="https://vein.angoren.com/product/">Product</a> ·
@@ -41,8 +41,8 @@ I build local-first AI systems and desktop software in Go and TypeScript. Most o
 
 ## Open Source
 
-- **[`goren`](https://github.com/gorenx/goren)** (`Go`) · Single-binary AI agent server built with GoAkt actors and SQLite. Append-only session log as source of truth, isolated execution/credentials/tools, native and MCP tools, embedded Web UI, no Node.js runtime.
-- **[`meking`](https://github.com/gorenx/meking)** (`Go`) · Local knowledge memory for AI agents. Versioned entities, relations, and claims anchored to source text, memory activation updated from natural recall, multi-mode GraphRAG search, and MCP.
+- **[`goren`](https://github.com/gorenx/goren)** (`Go`) · Extensible AI agent server built on GoAkt actors. Agent, Session, Tools, and LLM are separate owners; capabilities are composed through typed configuration and storage adapters behind capability-owned contracts. Append-only session log, streaming, cancellation, structured questions and approvals, native and MCP tools (stdio and Streamable HTTP), and an embedded Web UI in a single binary.
+- **[`meking`](https://github.com/gorenx/meking)** (`Go`) · Knowledge memory service for AI agents. Versioned entities, relations, and claims anchored to source evidence; FSRS-based memory activation from natural recall with replayable observation history; Root and Child Zones for user and session isolation; Basic, Local, Global, and DRIFT GraphRAG search; MCP and Web UI, with a document-analysis sidecar for PDF, DOCX, PPTX, XLSX, and HTML.
 
 <p align="center">
   <sub><a href="https://vein.angoren.com/">vein.angoren.com</a> · <a href="https://github.com/gorenx/vein">github.com/gorenx/vein</a></sub>
