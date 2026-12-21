@@ -2,7 +2,7 @@
   <strong>English</strong> · <a href="https://github.com/gorenx/gorenx/blob/main/README.zh-CN.md">简体中文</a>
 </div>
 
-I build local-first AI software in Go and TypeScript. Right now most of my time goes into **Vein**, a macOS workspace for notes and publishing, alongside two Go projects on agent runtimes and local memory.
+I build local-first AI systems and desktop software in Go and TypeScript. Most of my work focuses on deterministic local state, durable memory, and end-to-end macOS apps.
 
 ## Vein
 
@@ -15,8 +15,12 @@ I build local-first AI software in Go and TypeScript. Right now most of my time 
     </td>
     <td valign="top">
       <strong><a href="https://vein.angoren.com/">vein.</a></strong> · Write from life. Leave a mark.<br /><br />
-      A local-first desktop app for Apple silicon Macs. Save notes, photos, and documents, or pull material from local <strong>Claude Code / Codex</strong> sessions. Map paragraphs back to sources on a canvas, review AI edits as sentence-level diffs with version history, and branch drafts for WeChat Official Account, Zhihu, X, or Markdown. Everything stays in local SQLite.
-      <br /><br />
+      Local-first AI creation workstation for Apple silicon Macs, built with Electron, React, Go, and SQLite.
+      <ul>
+        <li><strong>Go-owned local engine:</strong> SQLite (FTS5/BM25) storage, transactions, revision-conflict guards, and immutable version history managed in Go; model sessions never act as business truth.</li>
+        <li><strong>Notes, files, and coding sessions:</strong> Capture text, PDF, DOCX, images, and video, or run a resumable distillation pipeline over local <strong>Claude Code / Codex</strong> sessions into evidence-linked materials.</li>
+        <li><strong>Structured co-editing and delivery:</strong> Bidirectional canvas-to-manuscript links, selectable sentence diffs, installable Skills and image generation, multi-platform branches (WeChat Official Account, Zhihu, X), and direct draft-box delivery via a built-in browser.</li>
+      </ul>
       <a href="https://vein.angoren.com/">Website</a> ·
       <a href="https://vein.angoren.com/product/">Product</a> ·
       <a href="https://vein.angoren.com/film/">30s Film</a> ·
@@ -37,9 +41,9 @@ I build local-first AI software in Go and TypeScript. Right now most of my time 
 
 ## Open Source
 
-- **[`goren`](https://github.com/gorenx/goren)** (`Go`) · Single-binary AI agent server built with GoAkt and SQLite. Append-only session log, native and MCP tools, embedded Web UI, no Node.js runtime.
-- **[`meking`](https://github.com/gorenx/meking)** (`Go`) · Local knowledge memory for AI agents. Versioned entities, relations, and claims linked to source text, recall-driven activation, GraphRAG search, and MCP.
+- **[`goren`](https://github.com/gorenx/goren)** (`Go`) · Single-binary AI agent server built with GoAkt actors and SQLite. Append-only session log as source of truth, isolated execution/credentials/tools, native and MCP tools, embedded Web UI, no Node.js runtime.
+- **[`meking`](https://github.com/gorenx/meking)** (`Go`) · Local knowledge memory for AI agents. Versioned entities, relations, and claims anchored to source text, memory activation updated from natural recall, multi-mode GraphRAG search, and MCP.
 
 <p align="center">
-  <sub><a href="https://vein.angoren.com/">vein.angoren.com</a></sub>
+  <sub><a href="https://vein.angoren.com/">vein.angoren.com</a> · <a href="https://github.com/gorenx/vein">github.com/gorenx/vein</a></sub>
 </p>
