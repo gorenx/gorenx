@@ -2,13 +2,9 @@
   <strong>English</strong> · <a href="https://github.com/gorenx/gorenx/blob/main/README.zh-CN.md">简体中文</a>
 </div>
 
-### AI made generating words cheap — and made real, verifiable experience scarce.
+I build local-first AI software in Go and TypeScript. Right now most of my time goes into **Vein**, a macOS workspace for notes and publishing, alongside two Go projects on agent runtimes and local memory.
 
-I design and build local-first AI software and the Go systems underneath it: explicit state ownership, durable local memory, and calm tools that turn everyday work and lived experience into lasting public value.
-
----
-
-### Vein · Flagship Product
+## Vein
 
 <table>
   <tr>
@@ -18,13 +14,13 @@ I design and build local-first AI software and the Go systems underneath it: exp
       </a>
     </td>
     <td valign="top">
-      <strong><a href="https://vein.angoren.com/">vein.</a></strong> — <em>Write from life. Leave a mark.</em><br /><br />
-      Meaningful essays and technical columns rarely start from a blank page — they grow from a passing observation, a screenshot, or a real system problem you just debugged. <strong>Vein</strong> is a local-first AI workspace for Apple silicon Macs bridging effortless daily capture with a serious publishing workstation: save notes and photos or distill first-hand materials from local <strong>Claude Code / Codex</strong> sessions, thread sources on a visual canvas, review AI proposals line by line with immutable version history, and branch multi-platform editions (WeChat Official Account, Zhihu, X) or clean Markdown — all kept on your Mac.
+      <strong><a href="https://vein.angoren.com/">vein.</a></strong> · Write from life. Leave a mark.<br /><br />
+      A local-first desktop app for Apple silicon Macs. Save notes, photos, and documents, or pull material from local <strong>Claude Code / Codex</strong> sessions. Map paragraphs back to sources on a canvas, review AI edits as sentence-level diffs with version history, and branch drafts for WeChat Official Account, Zhihu, X, or Markdown. Everything stays in local SQLite.
       <br /><br />
       <a href="https://vein.angoren.com/">Website</a> ·
-      <a href="https://vein.angoren.com/product/">Product Design</a> ·
+      <a href="https://vein.angoren.com/product/">Product</a> ·
       <a href="https://vein.angoren.com/film/">30s Film</a> ·
-      <a href="https://github.com/gorenx/vein">Mac Releases &amp; Issues</a>
+      <a href="https://github.com/gorenx/vein">Releases &amp; Issues</a>
     </td>
   </tr>
 </table>
@@ -39,17 +35,11 @@ I design and build local-first AI software and the Go systems underneath it: exp
   </a>
 </p>
 
----
+## Open Source
 
-### Under the Hood · Open-Source Systems
-
-Alongside Vein, I open-source the Go runtime and memory primitives I build to keep AI agents inspectable, persistent, and local-first:
-
-- **[`goren`](https://github.com/gorenx/goren)** `Go` — Single-binary AI agent server built on GoAkt actors and SQLite. Separates agent execution, append-only session truth, credentials, and native/MCP tools into explicit owners, with an embedded Web UI and zero Node.js runtime dependency.
-- **[`meking`](https://github.com/gorenx/meking)** `Go` — Local knowledge memory for AI agents. Stores versioned entities, relations, and claims linked back to source evidence, updating memory activation from natural conversational recall with GraphRAG retrieval and MCP.
-
----
+- **[`goren`](https://github.com/gorenx/goren)** (`Go`) · Single-binary AI agent server built with GoAkt and SQLite. Append-only session log, native and MCP tools, embedded Web UI, no Node.js runtime.
+- **[`meking`](https://github.com/gorenx/meking)** (`Go`) · Local knowledge memory for AI agents. Versioned entities, relations, and claims linked to source text, recall-driven activation, GraphRAG search, and MCP.
 
 <p align="center">
-  <sub><a href="https://vein.angoren.com/">vein.angoren.com</a> · <a href="https://github.com/gorenx/vein">github.com/gorenx/vein</a></sub>
+  <sub><a href="https://vein.angoren.com/">vein.angoren.com</a></sub>
 </p>
