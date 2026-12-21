@@ -2,13 +2,13 @@
   <strong>English</strong> · <a href="https://github.com/gorenx/gorenx/blob/main/README.zh-CN.md">简体中文</a>
 </div>
 
-### Independent builder of local-first AI tools & Go agent systems
+### AI made generating words cheap — and made real, verifiable experience scarce.
 
-Building calm, durable software where your notes, memory, and conversations stay on your own machine — with explicit boundaries and verifiable state.
+I design and build local-first AI software and the Go systems underneath it: explicit state ownership, durable local memory, and calm tools that turn everyday work and lived experience into lasting public value.
 
 ---
 
-### Currently building
+### Vein · Flagship Product
 
 <table>
   <tr>
@@ -18,8 +18,8 @@ Building calm, durable software where your notes, memory, and conversations stay
       </a>
     </td>
     <td valign="top">
-      <strong><a href="https://vein.angoren.com/">vein.</a></strong> — <em>Write from life. Leave a mark.</em><br />
-      A local-first AI writing workspace for Mac. Capture stray notes, photos, and documents; connect sources on a visual canvas; review AI edits line by line; preview mobile layouts and export clean Markdown.
+      <strong><a href="https://vein.angoren.com/">vein.</a></strong> — <em>Write from life. Leave a mark.</em><br /><br />
+      Meaningful essays and technical columns rarely start from a blank page — they grow from a passing observation, a screenshot, or a real system problem you just debugged. <strong>Vein</strong> is a local-first AI workspace for Apple silicon Macs bridging effortless daily capture with a serious publishing workstation: save notes and photos or distill first-hand materials from local <strong>Claude Code / Codex</strong> sessions, thread sources on a visual canvas, review AI proposals line by line with immutable version history, and branch multi-platform editions (WeChat Official Account, Zhihu, X) or clean Markdown — all kept on your Mac.
       <br /><br />
       <a href="https://vein.angoren.com/">Website</a> ·
       <a href="https://vein.angoren.com/product/">Product Design</a> ·
@@ -41,23 +41,15 @@ Building calm, durable software where your notes, memory, and conversations stay
 
 ---
 
-### Open-source projects
+### Under the Hood · Open-Source Systems
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| **[vein](https://github.com/gorenx/vein)** | `macOS` · `AI` | Public releases, release notes, and issue tracking for Vein — local-first AI writing workspace for Apple silicon Macs. |
-| **[goren](https://github.com/gorenx/goren)** | `Go` · `MCP` | Extensible single-binary AI agent server with persistent SQLite sessions, GoAkt actors, streaming LLM output, native & MCP tools, and an embedded Web UI. |
-| **[meking](https://github.com/gorenx/meking)** | `Go` · `MCP` | Local knowledge memory for AI agents with natural-recall activation, versioned knowledge graphs, GraphRAG retrieval, and MCP. |
-| **[openiam](https://github.com/gorenx/openiam)** | `Go` | Composable Identity & Access Management SDK (`authn`, `identity`, `authz`, `tenant`), runnable standalone or embedded as a library. |
+Alongside Vein, I open-source the Go runtime and memory primitives I build to keep AI agents inspectable, persistent, and local-first:
+
+- **[`goren`](https://github.com/gorenx/goren)** `Go` — Single-binary AI agent server built on GoAkt actors and SQLite. Separates agent execution, append-only session truth, credentials, and native/MCP tools into explicit owners, with an embedded Web UI and zero Node.js runtime dependency.
+- **[`meking`](https://github.com/gorenx/meking)** `Go` — Local knowledge memory for AI agents. Stores versioned entities, relations, and claims linked back to source evidence, updating memory activation from natural conversational recall with GraphRAG retrieval and MCP.
 
 ---
 
-### Engineering principles
-
-- **Local-first ownership** — Personal archives, memory graphs, and session history belong on the user's own machine.
-- **Explicit boundaries** — Clear state ownership, verifiable revisions, and human-in-the-loop review instead of silent automation.
-- **Self-contained craft** — Quiet, focused tools designed for long-term everyday use.
-
 <p align="center">
-  <sub><a href="https://vein.angoren.com/">vein.angoren.com</a></sub>
+  <sub><a href="https://vein.angoren.com/">vein.angoren.com</a> · <a href="https://github.com/gorenx/vein">github.com/gorenx/vein</a></sub>
 </p>
